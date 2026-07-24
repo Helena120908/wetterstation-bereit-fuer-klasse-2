@@ -1,0 +1,78 @@
+<svg viewBox="0 0 2000 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito:wght@400;700;800&amp;display=swap');
+      .fun { font-family: 'Baloo 2', 'Nunito', sans-serif; }
+      .body { font-family: 'Nunito', sans-serif; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#1e3a8a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="2000" height="1600" fill="url(#bg)"/>
+
+  <text x="1000" y="150" text-anchor="middle" class="fun" font-size="60" font-weight="800" fill="#1e3a8a">So sehen die Arbeitsblätter aus</text>
+
+  <!-- worksheet card, tilted -->
+  <g transform="rotate(-3 1000 900)">
+    <rect x="330" y="240" width="1340" height="1260" rx="34" fill="#fffaf0" stroke="#e5e7eb" stroke-width="4" filter="url(#softShadow)"/>
+
+    <rect x="380" y="290" width="90" height="90" rx="20" fill="#2563eb"/>
+    <text x="425" y="348" text-anchor="middle" class="fun" font-size="46" fill="#ffffff">✏️</text>
+    <text x="500" y="335" class="fun" font-size="40" font-weight="800" fill="#1f2937">Mein Übungsblatt</text>
+    <text x="500" y="372" class="body" font-size="24" fill="#6b7280">Mathe · Der Ergänzungstrick</text>
+
+    <rect x="380" y="420" width="1240" height="26" rx="13" fill="#e5e7eb"/>
+    <rect x="380" y="420" width="520" height="26" rx="13" fill="#2563eb"/>
+    <text x="380" y="480" class="body" font-size="22" fill="#6b7280">8 von 25 geschafft</text>
+
+    <g class="fun" font-size="32">
+      <circle cx="420" cy="555" r="30" fill="#fde047"/>
+      <text x="420" y="565" text-anchor="middle" font-size="30">⭐</text>
+      <text x="470" y="567" fill="#1f2937">57 − 29 = ?</text>
+
+      <circle cx="420" cy="618" r="30" fill="#fde047"/>
+      <text x="420" y="628" text-anchor="middle" font-size="30">⭐</text>
+      <text x="470" y="630" fill="#1f2937">64 − 28 = ?</text>
+
+      <circle cx="420" cy="681" r="30" fill="#fde047"/>
+      <text x="420" y="691" text-anchor="middle" font-size="30">⭐</text>
+      <text x="470" y="693" fill="#1f2937">83 − 56 = ?</text>
+
+      <circle cx="420" cy="744" r="30" fill="#e5e7eb"/>
+      <text x="420" y="754" text-anchor="middle" font-size="26" fill="#9ca3af">4</text>
+      <text x="470" y="756" fill="#1f2937">92 − 67 = ?</text>
+
+      <circle cx="420" cy="807" r="30" fill="#e5e7eb"/>
+      <text x="420" y="817" text-anchor="middle" font-size="26" fill="#9ca3af">5</text>
+      <text x="470" y="819" fill="#1f2937">71 − 45 = ?</text>
+
+      <circle cx="420" cy="870" r="30" fill="#e5e7eb"/>
+      <text x="420" y="880" text-anchor="middle" font-size="26" fill="#9ca3af">6</text>
+      <text x="470" y="882" fill="#1f2937">44 − 19 = ?</text>
+
+      <circle cx="420" cy="933" r="30" fill="#e5e7eb"/>
+      <text x="420" y="943" text-anchor="middle" font-size="26" fill="#9ca3af">7</text>
+      <text x="470" y="945" fill="#1f2937">63 − 27 = ?</text>
+    </g>
+
+    <rect x="380" y="1000" width="1240" height="4" fill="#e5e7eb"/>
+
+    <rect x="380" y="1050" width="1240" height="110" rx="20" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
+    <text x="410" y="1090" class="fun" font-size="26" font-weight="700" fill="#1e3a8a">💡 Ergänzungstrick</text>
+    <text x="410" y="1126" class="body" font-size="22" fill="#374151">7 − 4 = 3 → „verliebte Zahl" von 3 ist 7 …</text>
+
+    <rect x="380" y="1190" width="600" height="70" rx="35" fill="#2563eb"/>
+    <text x="680" y="1234" text-anchor="middle" class="fun" font-size="24" font-weight="700" fill="#ffffff">🙈 Lösungen anzeigen</text>
+
+    <text x="1610" y="1460" text-anchor="end" class="fun" font-size="90">🐯</text>
+  </g>
+
+  <rect x="800" y="1524" width="400" height="56" rx="28" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="1000" y="1560" text-anchor="middle" class="fun" font-size="28" font-weight="700" fill="#78350f">🦊 eine SchlauFux Marke</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg viewBox="0 0 2000 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito:wght@700;800&amp;display=swap');
+      .fun { font-family: 'Baloo 2', 'Nunito', sans-serif; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef9ec"/>
+      <stop offset="100%" stop-color="#fdeec4"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#78350f" flood-opacity="0.18"/>
+    </filter>
+    <filter id="bigShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#14532d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="2000" height="1600" fill="url(#bg)"/>
+  <ellipse cx="1000" cy="1720" rx="950" ry="480" fill="url(#greenGrad)" opacity="0.95"/>
+
+  <g opacity="0.5" fill="#86efac">
+    <ellipse cx="130" cy="160" rx="120" ry="52" transform="rotate(-30 130 160)"/>
+    <ellipse cx="1870" cy="180" rx="130" ry="55" transform="rotate(28 1870 180)"/>
+  </g>
+
+  <!-- eyebrow badge -->
+  <rect x="650" y="100" width="700" height="76" rx="38" fill="url(#badgeGrad)" filter="url(#softShadow)"/>
+  <text x="1000" y="150" text-anchor="middle" class="fun" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="2">☀️ SOMMERFERIEN-CHALLENGE</text>
+
+  <!-- main headline -->
+  <text x="1000" y="300" text-anchor="middle" class="fun" font-size="120" font-weight="800" fill="#14532d">30 TAGE</text>
+  <text x="1000" y="420" text-anchor="middle" class="fun" font-size="98" font-weight="800" fill="#ea580c">CHALLENGE</text>
+
+  <!-- subtitle pill -->
+  <rect x="560" y="465" width="880" height="84" rx="42" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="1000" y="520" text-anchor="middle" class="fun" font-size="38" font-weight="700" fill="#166534">🦁 Fit für die 2. Klasse</text>
+
+  <text x="1000" y="590" text-anchor="middle" class="fun" font-size="30" font-weight="700" fill="#78350f" opacity="0.85">Woche 1: Die Dschungel-Insel</text>
+
+  <!-- mascot: Tilly alone, big and central -->
+  <g filter="url(#bigShadow)" transform="translate(650,600) scale(3.5)">
+    <ellipse cx="55" cy="152" rx="18" ry="12" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="145" cy="152" rx="18" ry="12" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="42" cy="112" rx="16" ry="11" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="158" cy="112" rx="16" ry="11" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="100" cy="118" rx="72" ry="56" fill="#4ade80" stroke="#15803d" stroke-width="4"/>
+    <path d="M100 66 L100 174" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M31 118 L169 118" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M52 78 L148 158" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M148 78 L52 158" stroke="#15803d" stroke-width="3" fill="none"/>
+    <circle cx="100" cy="55" r="32" fill="#fde3b6" stroke="#c88a4c" stroke-width="3"/>
+    <circle cx="87" cy="48" r="8" fill="#fff"/>
+    <circle cx="113" cy="48" r="8" fill="#fff"/>
+    <circle cx="88" cy="49" r="4" fill="#1f2937"/>
+    <circle cx="114" cy="49" r="4" fill="#1f2937"/>
+    <ellipse cx="76" cy="63" rx="6.5" ry="4.5" fill="#fca5a5" opacity="0.7"/>
+    <ellipse cx="124" cy="63" rx="6.5" ry="4.5" fill="#fca5a5" opacity="0.7"/>
+    <path d="M87 66 Q100 76 113 66" stroke="#7c4a20" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- subject icon strip -->
+  <g class="fun" font-size="30" font-weight="700" fill="#14532d" text-anchor="middle">
+    <g transform="translate(500,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">➗</text></g>
+    <g transform="translate(700,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">📖</text></g>
+    <g transform="translate(900,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">📚</text></g>
+    <g transform="translate(1100,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">🇬🇧</text></g>
+    <g transform="translate(1300,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">🌍</text></g>
+    <g transform="translate(1500,1290)"><circle r="62" fill="#ffffff" filter="url(#softShadow)"/><text y="14" font-size="48">🏃</text></g>
+  </g>
+
+  <!-- bottom badge -->
+  <rect x="480" y="1440" width="1040" height="100" rx="50" fill="#14532d" filter="url(#softShadow)"/>
+  <text x="1000" y="1507" text-anchor="middle" class="fun" font-size="38" font-weight="700" fill="#ffffff">5 Tage · Sofort startklar · PDF + digital</text>
+
+  <rect x="800" y="1548" width="400" height="56" rx="28" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="1000" y="1584" text-anchor="middle" class="fun" font-size="28" font-weight="700" fill="#78350f">🦊 eine SchlauFux Marke</text>
+</svg>

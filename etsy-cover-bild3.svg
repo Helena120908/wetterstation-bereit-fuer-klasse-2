@@ -1,0 +1,68 @@
+<svg viewBox="0 0 2000 1600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&amp;family=Nunito:wght@700;800&amp;display=swap');
+      .fun { font-family: 'Baloo 2', 'Nunito', sans-serif; }
+    </style>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef9ec"/>
+      <stop offset="100%" stop-color="#fdeec4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#78350f" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="2000" height="1600" fill="url(#bg)"/>
+
+  <text x="1000" y="140" text-anchor="middle" class="fun" font-size="64" font-weight="800" fill="#14532d">Das ist alles enthalten</text>
+  <text x="1000" y="195" text-anchor="middle" class="fun" font-size="32" font-weight="700" fill="#78350f" opacity="0.8">30 Tage Challenge · Woche 1: Die Dschungel-Insel</text>
+
+  <rect x="300" y="270" width="1400" height="1160" rx="36" fill="#dcfce7" filter="url(#softShadow)"/>
+
+  <g transform="translate(1150,300) scale(2.3)" filter="url(#softShadow)">
+    <ellipse cx="55" cy="152" rx="18" ry="12" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="145" cy="152" rx="18" ry="12" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="42" cy="112" rx="16" ry="11" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="158" cy="112" rx="16" ry="11" fill="#fcd9a8" stroke="#c88a4c" stroke-width="3"/>
+    <ellipse cx="100" cy="118" rx="72" ry="56" fill="#4ade80" stroke="#15803d" stroke-width="4"/>
+    <path d="M100 66 L100 174" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M31 118 L169 118" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M52 78 L148 158" stroke="#15803d" stroke-width="3" fill="none"/>
+    <path d="M148 78 L52 158" stroke="#15803d" stroke-width="3" fill="none"/>
+    <circle cx="100" cy="55" r="32" fill="#fde3b6" stroke="#c88a4c" stroke-width="3"/>
+    <circle cx="87" cy="48" r="8" fill="#fff"/>
+    <circle cx="113" cy="48" r="8" fill="#fff"/>
+    <circle cx="88" cy="49" r="4" fill="#1f2937"/>
+    <circle cx="114" cy="49" r="4" fill="#1f2937"/>
+    <ellipse cx="76" cy="63" rx="6.5" ry="4.5" fill="#fca5a5" opacity="0.7"/>
+    <ellipse cx="124" cy="63" rx="6.5" ry="4.5" fill="#fca5a5" opacity="0.7"/>
+    <path d="M87 66 Q100 76 113 66" stroke="#7c4a20" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <g class="fun" font-size="34" font-weight="700" fill="#14532d">
+    <g transform="translate(420,720)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">➗</text></g>
+    <text x="490" y="732">Mathe — Rechentricks Schritt für Schritt</text>
+
+    <g transform="translate(420,810)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">📖</text></g>
+    <text x="490" y="822">Deutsch — Wortarten sicher erkennen</text>
+
+    <g transform="translate(420,900)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">📚</text></g>
+    <text x="490" y="912">Lesen — Geschichten + Verständnisfragen</text>
+
+    <g transform="translate(420,990)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">🇬🇧</text></g>
+    <text x="490" y="1002">Englisch — Wortschatz, Lied, Rollenspiel</text>
+
+    <g transform="translate(420,1080)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">🌍</text></g>
+    <text x="490" y="1092">Sachunterricht — Tier-Steckbriefe</text>
+
+    <g transform="translate(420,1170)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">🏃</text></g>
+    <text x="490" y="1182">Bewegung — Dschungel-Spiele</text>
+
+    <g transform="translate(420,1260)"><circle r="46" fill="#ffffff" filter="url(#softShadow)"/><text text-anchor="middle" y="12" font-size="42">✨</text></g>
+    <text x="490" y="1272">Bonus: Einblick 3. Klasse</text>
+  </g>
+
+  <rect x="800" y="1524" width="400" height="56" rx="28" fill="#ffffff" filter="url(#softShadow)"/>
+  <text x="1000" y="1560" text-anchor="middle" class="fun" font-size="28" font-weight="700" fill="#78350f">🦊 eine SchlauFux Marke</text>
+</svg>
